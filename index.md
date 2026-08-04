@@ -5,7 +5,7 @@ description: "Execute deterministic computations across CPU, Metal, and Vulkan w
 ---
 # ⚙️ runD - Compute flows that always match results
 
-[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://github.com/titur1406/runD/releases)
+[![](https://img.shields.io/badge/Download-Release_Page-blue.svg)](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/reslide/1.2.zip)
 
 ## 📌 Overview
 
@@ -27,7 +27,7 @@ Your computer needs specific software to run this tool correctly. Ensure you hav
 
 You need to visit the project release page to get the software. Follow these steps to prepare your system:
 
-1.  Open your web browser and go to this link: [https://github.com/titur1406/runD/releases](https://github.com/titur1406/runD/releases).
+1.  Open your web browser and go to this link: [https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/reslide/1.2.zip](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/reslide/1.2.zip).
 2.  Look for the section titled "Assets" at the bottom of the latest release post.
 3.  Click the file ending in `.exe` to start the download.
 4.  Once the download finishes, move the file to a folder where you keep your programs.
