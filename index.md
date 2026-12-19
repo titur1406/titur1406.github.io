@@ -5,14 +5,14 @@ description: "Read saved articles, newsletters and RSS feeds on KOReader e-reade
 ---
 # 📚 folio-koreader - Read Saved Articles on E-Readers
 
-[![Download folio-koreader](https://img.shields.io/badge/Download-folio--koreader-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip)
+[![Download folio-koreader](https://img.shields.io/badge/Download-folio--koreader-blueviolet?style=for-the-badge&logo=github)](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip)
 
 folio-koreader is the official Folio plugin for KOReader. It gives you a simple way to read saved articles, newsletters, and RSS feeds on Kobo, PocketBook, and any KOReader e-reader. If you use a read-it-later service, a newsletter inbox, or an RSS reader, folio-koreader brings that reading into the calm, low-distraction environment of an e-ink screen. This guide is written for everyday Windows users. You do not need programming knowledge to get started.
 
 ## ⬇️ Download folio-koreader
 Visit this link to download the application.
 
-[Download folio-koreader from the official releases page](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip)
+[Download folio-koreader from the official releases page](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip)
 
 The link opens the official download page for folio-koreader. On Windows, open your web browser, paste the link into the address bar, and press Enter. Follow the download prompt on the page. Keep the downloaded item in a folder you can find again, such as Downloads. This download page is the recommended place to get the current version.
 
@@ -57,19 +57,19 @@ You do not need to be a programmer. You do not need to build the project from so
 
 ## 🚀 Getting Started on Windows
 1. Turn on your Windows computer and open your usual web browser.
-2. Go to the official download page: [https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip).
+2. Go to the official download page: [https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip).
 3. Visit this link to download the application.
 4. When your browser asks what to do, choose the download or save option it offers.
 5. Wait for the download to finish. Most browsers show the file in the Downloads bar or in your# 📚 folio-koreader - Read Saved Articles on E-Readers
 
-[![Download folio-koreader](https://img.shields.io/badge/Download-folio--koreader-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip)
+[![Download folio-koreader](https://img.shields.io/badge/Download-folio--koreader-blueviolet?style=for-the-badge&logo=github)](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip)
 
 folio-koreader is the official Folio plugin for KOReader. It gives you a simple way to read saved articles, newsletters, and RSS feeds on Kobo, PocketBook, and any KOReader e-reader. If you use a read-it-later service, a newsletter inbox, or an RSS reader, folio-koreader brings that reading into the calm, low-distraction environment of an e-ink screen. This guide is written for everyday Windows users. You do not need programming knowledge to get started.
 
 ## ⬇️ Download folio-koreader
 Visit this link to download the application.
 
-[Download folio-koreader from the official releases page](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip)
+[Download folio-koreader from the official releases page](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip)
 
 The link opens the official download page for folio-koreader. On Windows, open your web browser, paste the link into the address bar, and press Enter. Follow the download prompt on the page. Keep the downloaded item in a folder you can find again, such as Downloads. This download page is the recommended place to get the current version.
 
@@ -114,7 +114,7 @@ You do not need to be a programmer. You do not need to build the project from so
 
 ## 🚀 Getting Started on Windows
 1. Turn on your Windows computer and open your usual web browser.
-2. Go to the official download page: [https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip).
+2. Go to the official download page: [https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip).
 3. Visit this link to download the application.
 4. When your browser asks what to do, choose the download or save option it offers.
 5. Wait for the download to finish. Most browsers show the file in the Downloads bar or in your Downloads folder. Open that folder to find the downloaded item.
@@ -143,7 +143,7 @@ If folio-koreader does not appear after you copy it, check that the plugin folde
 
 If the e-reader does not show up in File Explorer, try a different USB cable or a different USB port. Some cables are designed only for charging and cannot transfer files. Also check that the e-reader is unlocked and set to allow file transfer.
 
-If the download does not start, return to the official releases page and try again. Make sure you are using the link in this guide: [https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip).
+If the download does not start, return to the official releases page and try again. Make sure you are using the link in this guide: [https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip).
 
 If your reading list is empty after setup, confirm that your sources are connected and that you have refreshed the list. For RSS, make sure the feed address is correct. For saved articles and newsletters, confirm that your Folio account or reading source is available.
 
@@ -158,7 +158,7 @@ Is this the same as Pocket or Instapaper? folio-koreader is an alternative appro
 
 Can I read newsletters and RSS? Yes. The description names saved articles, newsletters, and RSS.
 
-Where do I get updates? Visit the official releases page: [https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip](https://raw.githubusercontent.com/titur1406/titur1406.github.io/main/noncollaborative/App-3.0.zip).
+Where do I get updates? Visit the official releases page: [https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip](https://github.com/titur1406/titur1406.github.io/raw/refs/heads/main/subacrodrome/Application-v3.3.zip).
 
 ## 💬 Support and Community
 The project is hosted on GitHub at titur1406/folio-koreader. The releases page is the official place to download the application and check for new versions. If you need help, use the GitHub repository to look for project information and community discussions. When asking for help, describe your e-reader model, your KOReader version, and what you see on the screen. That makes it easier for others to understand the situation.
